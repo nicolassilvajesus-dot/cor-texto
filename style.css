@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+}
+
+h1{
+
+    color: blue;
+}
+
+.t1{
+    color: brown;
+
+}
+
+.texto{
+    color: rgb(68, 15, 167);
+}
+
+.branco{
+    width: 100%;
+    height: 400px;
+    background-color: antiquewhite;
+}
+
+.black{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+    padding: 40px;
+}
+
+header{
+    padding: 10px;
+    position: fixed;
+    color: azure;
+    width: 100%;
+    background: rgba(225, 225, 225,0.1);
+
+}
+
+footer{
+    padding: 30px;
+    text-align: center;
+    font-size: 12px;
+}
